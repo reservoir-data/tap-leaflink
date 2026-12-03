@@ -623,15 +623,6 @@
     {
       "breadcrumb": [
         "properties",
-        "extern_sts_ids"
-      ],
-      "metadata": {
-        "inclusion": "available"
-      }
-    },
-    {
-      "breadcrumb": [
-        "properties",
         "strain_classification_display"
       ],
       "metadata": {
@@ -869,16 +860,6 @@
         "description": "The id for the QuickBooks Online income account.",
         "type": [
           "string",
-          "null"
-        ]
-      },
-      "extern_sts_ids": {
-        "description": "Id used by the Metrc add on.",
-        "items": {
-          "type": "string"
-        },
-        "type": [
-          "array",
           "null"
         ]
       },
