@@ -6993,15 +6993,6 @@
             }
           },
           {
-            "name": "s2s_connected",
-            "in": "query",
-            "description": "Filter by s2s_connected",
-            "required": false,
-            "schema": {
-              "type": "string"
-            }
-          },
-          {
             "name": "company_slug",
             "in": "query",
             "description": "Filter by the seller company slug",
@@ -7159,7 +7150,6 @@
                         "image_count": 1,
                         "is_ancillary": false,
                         "s2s_conversion_amount": "1.0000",
-                        "extern_sts_ids": null,
                         "strain_classification_display": "N/A",
                         "modified": "2020-06-11T15:53:07.137980-06:00",
                         "sub_category": 14,
@@ -7247,7 +7237,6 @@
                         "image_count": 1,
                         "is_ancillary": false,
                         "s2s_conversion_amount": "1.0000",
-                        "extern_sts_ids": null,
                         "strain_classification_display": "N/A",
                         "modified": "2020-06-11T15:53:07.137980-06:00",
                         "sub_category": 14,
@@ -12559,13 +12548,6 @@
             },
             "uniqueItems": true
           },
-          "extern_sts_ids": {
-            "description": "Id used by the Metrc add on.",
-            "type": "array",
-            "items": {
-              "type": "string"
-            }
-          },
           "base_units_per_unit": {
             "description": "Required if using Unit as base unit of measure. If the product `unit_of_measure` is `Unit`, this describes the number of base units in each unit of the product.  The base unit is defined by the product category.<br>`Cartridges = Grams`<br>`Topicals = Milligrams of Cannabinoids`<br>`Concentrates = Grams`<br>`Flower (excluding Seeds and Clones) = Grams`<br>`Edibles & Ingestibles = Milligrams of Cannabinoids`<br>`Pre-Rolls = Grams`<br>`Accessories = N/A`",
             "type": "string",
@@ -12897,13 +12879,6 @@
               "type": "integer"
             },
             "uniqueItems": true
-          },
-          "extern_sts_ids": {
-            "description": "Id used by the Metrc add on.",
-            "type": "array",
-            "items": {
-              "type": "string"
-            }
           },
           "base_units_per_unit": {
             "description": "If the product `unit_of_measure` is `Unit`, this describes the number of base units in each unit of the product.  The base unit is defined by the product category.<br>`Cartridges = Grams`<br>`Topicals = Milligrams of Cannabinoids`<br>`Concentrates = Grams`<br>`Flower (excluding Seeds and Clones) = Grams`<br>`Edibles & Ingestibles = Milligrams of Cannabinoids`<br>`Pre-Rolls = Grams`<br>`Accessories = N/A`",
@@ -13254,13 +13229,6 @@
             "format": "decimal",
             "description": "Conversion value used by the Metrc add on."
           },
-          "extern_sts_ids": {
-            "description": "Id used by the Metrc add on.",
-            "type": "array",
-            "items": {
-              "type": "string"
-            }
-          },
           "strain_classification_display": {
             "title": "Strain classification display",
             "type": "string",
@@ -13380,7 +13348,6 @@
           "image_count": 1,
           "is_ancillary": false,
           "s2s_conversion_amount": "1.0000",
-          "extern_sts_ids": null,
           "strain_classification_display": "N/A",
           "modified": "2020-06-11T15:53:07.137980-06:00",
           "sub_category": 14,
@@ -13679,13 +13646,6 @@
             "format": "decimal",
             "description": "Conversion value used by the Metrc add on."
           },
-          "extern_sts_ids": {
-            "description": "Id used by the Metrc add on.",
-            "type": "array",
-            "items": {
-              "type": "string"
-            }
-          },
           "strain_classification_display": {
             "title": "Strain classification display",
             "type": "string",
@@ -13805,7 +13765,6 @@
           "image_count": 1,
           "is_ancillary": false,
           "s2s_conversion_amount": "1.0000",
-          "extern_sts_ids": null,
           "strain_classification_display": "N/A",
           "modified": "2020-06-11T15:53:07.137980-06:00",
           "sub_category": 14,
@@ -14104,13 +14063,6 @@
             "format": "decimal",
             "description": "Conversion value used by the Metrc add on."
           },
-          "extern_sts_ids": {
-            "description": "Id used by the Metrc add on.",
-            "type": "array",
-            "items": {
-              "type": "string"
-            }
-          },
           "strain_classification_display": {
             "title": "Strain classification display",
             "type": "string",
@@ -14264,7 +14216,6 @@
           "image_count": 1,
           "is_ancillary": false,
           "s2s_conversion_amount": "1.0000",
-          "extern_sts_ids": null,
           "strain_classification_display": "N/A",
           "modified": "2020-06-11T15:53:07.137980-06:00",
           "sub_category": 14,
