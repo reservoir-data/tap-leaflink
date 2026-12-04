@@ -43,6 +43,7 @@ tap-leaflink = "tap_leaflink.tap:TapLeafLink.cli"
 
 [dependency-groups]
 dev = [
+  "deptry>=0.25",
   { include-group = "scrape" },
   { include-group = "test" },
 ]
@@ -81,6 +82,12 @@ ignore = [
 ]
 future-annotations = true
 
+[tool.deptry.per_rule_ignores]
+DEP002 = [
+  "requests", # only imported by scripts/, but pinned for users of the tap
+  "s3fs",     # imported at runtime by fsspec
+]
+
 [tool.pyproject-fmt]
 max_supported_python = "3.16"
 table_format = "long"
@@ -111,8 +118,13 @@ env_list = [
   "py314",
   "py313",
   "py312",
+  "dependencies",
   "typing",
 ]
+[tool.tox.env.dependencies]
+description = "check for unused, missing and transitive dependencies"
+dependency_groups = [ "dev" ]
+commands = [ [ "deptry", "src" ] ]
 [tool.tox.env.typing]
 dependency_groups = [ "test", "typing" ]
 commands = [
