@@ -21,7 +21,6 @@ jobs:
       pull-requests: read
     with:
       pre-commit: true
-      lint-args: -e typing
     secrets:
       test-env: |
         TAP_LEAFLINK_API_KEY=${{ secrets.TAP_LEAFLINK_API_KEY }}
