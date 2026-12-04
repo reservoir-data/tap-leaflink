@@ -86,7 +86,7 @@ max_supported_python = "3.16"
 table_format = "long"
 
 [tool.typos.files]
-extend-exclude = [ "tap_leaflink/openapi/openapi.json", "tests/__snapshots__/test_schema_evolution/*.json" ]
+extend-exclude = [ "src/tap_leaflink/openapi/openapi.json", "tests/__snapshots__/test_schema_evolution/*.json" ]
 
 [tool.mypy]
 warn_unused_ignores = true
@@ -116,8 +116,8 @@ env_list = [
 [tool.tox.env.typing]
 dependency_groups = [ "test", "typing" ]
 commands = [
-  [ "mypy", { replace = "posargs", default = [ "tap_leaflink", "tests" ], extend = true } ],
-  [ "ty", "check", { replace = "posargs", default = [ "tap_leaflink", "tests" ], extend = true } ],
+  [ "mypy", { replace = "posargs", default = [ "src", "tests" ], extend = true } ],
+  [ "ty", "check", { replace = "posargs", default = [ "src", "tests" ], extend = true } ],
 ]
 [tool.tox.env_run_base]
 runner = "uv-venv-lock-runner"
