@@ -23,7 +23,7 @@ class LeafLinkPaginator(BaseHATEOASPaginator):
     @override
     def get_next_url(self, response: requests.Response) -> str | None:
         data = response.json()
-        return data.get("next")  # type: ignore[no-any-return]
+        return data.get("next")  # mypy: ignore[no-any-return]
 
 
 class LeafLinkStream(RESTStream):
